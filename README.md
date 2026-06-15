@@ -1,5 +1,9 @@
 <img width="977" height="522" alt="ec2 asg" src="https://github.com/user-attachments/assets/060a9b13-6ade-4af6-845d-b8b44f4efd95" />
 
+Built and deployed a fully automated EC2 scaling infrastructure using Terraform.
+
+The setup uses a Launch Template as a server blueprint, an Auto Scaling Group that maintains a fleet of EC2 instances across multiple Availability Zones, and a Target Tracking Policy that automatically adds or removes servers when CPU crosses 70%. A CloudWatch Dashboard gives real-time visibility into the fleet.
+
 ### **Problem**
 
 Many applications experience unpredictable traffic patterns that require manual instance scaling to maintain performance during peak times. Manual scaling leads to either over-provisioned resources during low traffic periods, resulting in unnecessary costs, or under-provisioned resources during high demand, causing poor user experience. Traditional launch configurations lack versioning capabilities and modern EC2 features, making infrastructure management complex and error-prone.
